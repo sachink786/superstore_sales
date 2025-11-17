@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SuperStore Sales Forecasting - Presentation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="presentation-container">
+    <!-- Slide 1: Title -->
+    <div class="slide active" data-slide="1">
+      <div class="slide-content title-slide">
+        <div class="decorative-circle circle-1"></div>
+        <div class="decorative-circle circle-2"></div>
+        <div class="decorative-circle circle-3"></div>
+        <div class="title-content">
+          <div class="icon-group">
+            <span class="icon">📊</span>
+            <span class="icon">📈</span>
+            <span class="icon">🎯</span>
+          </div>
+          <h1 class="main-title">SuperStore Sales Forecasting</h1>
+          <p class="subtitle">Machine Learning-Based Sales Prediction System</p>
+          <div class="presenter-info">
+            <div class="presenter-badge">
+              <span class="presenter-icon">👤</span>
+              <span class="presenter-name">Sachin Thakur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2: Agenda -->
+    <div class="slide" data-slide="2">
+      <div class="slide-content">
+        <h2 class="slide-title">Presentation Agenda</h2>
+        <div class="timeline-container">
+          <div class="timeline-item">
+            <div class="timeline-icon" style="background: #6366F1;">📋</div>
+            <div class="timeline-content">
+              <h3>Project Overview</h3>
+              <p>Dataset &amp; Scope</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon" style="background: #10B981;">🎯</div>
+            <div class="timeline-content">
+              <h3>Business Objectives</h3>
+              <p>Goals &amp; Targets</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon" style="background: #F59E0B;">📊</div>
+            <div class="timeline-content">
+              <h3>Data Analysis</h3>
+              <p>Key Insights</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon" style="background: #EF4444;">🤖</div>
+            <div class="timeline-content">
+              <h3>ML Approach</h3>
+              <p>Model Development</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon" style="background: #8B5CF6;">⚡</div>
+            <div class="timeline-content">
+              <h3>Model Performance</h3>
+              <p>Results &amp; Metrics</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon" style="background: #06B6D4;">🚀</div>
+            <div class="timeline-content">
+              <h3>Conclusion</h3>
+              <p>Next Steps</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3: Project Overview -->
+    <div class="slide" data-slide="3">
+      <div class="slide-content">
+        <h2 class="slide-title">Project Overview</h2>
+        <div class="overview-grid">
+          <div class="metric-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="metric-icon">📦</div>
+            <div class="metric-value">9,800</div>
+            <div class="metric-label">Total Transactions</div>
+          </div>
+          <div class="metric-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="metric-icon">📅</div>
+            <div class="metric-value">4 Years</div>
+            <div class="metric-label">2015-2018 (1,461 Days)</div>
+          </div>
+          <div class="metric-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <div class="metric-icon">🗺️</div>
+            <div class="metric-value">50 States</div>
+            <div class="metric-label">United States</div>
+          </div>
+          <div class="metric-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+            <div class="metric-icon">💰</div>
+            <div class="metric-value">$2,260,536</div>
+            <div class="metric-label">Total Sales</div>
+          </div>
+        </div>
+        <div class="subcategory-section">
+          <h3 class="subsection-title">Top 5 Sub-Categories by Sales</h3>
+          <div class="subcategory-grid">
+            <div class="subcategory-card">
+              <div class="subcategory-rank">1</div>
+              <div class="subcategory-info">
+                <h4>📱 Phones</h4>
+                <div class="subcategory-value">$392,000</div>
+                <div class="subcategory-percent">16.8%</div>
+              </div>
+            </div>
+            <div class="subcategory-card">
+              <div class="subcategory-rank">2</div>
+              <div class="subcategory-info">
+                <h4>🪑 Chairs</h4>
+                <div class="subcategory-value">$319,000</div>
+                <div class="subcategory-percent">13.7%</div>
+              </div>
+            </div>
+            <div class="subcategory-card">
+              <div class="subcategory-rank">3</div>
+              <div class="subcategory-info">
+                <h4>🗄️ Cabinets</h4>
+                <div class="subcategory-value">$275,000</div>
+                <div class="subcategory-percent">11.8%</div>
+              </div>
+            </div>
+            <div class="subcategory-card">
+              <div class="subcategory-rank">4</div>
+              <div class="subcategory-info">
+                <h4>🖨️ Copiers</h4>
+                <div class="subcategory-value">$234,000</div>
+                <div class="subcategory-percent">10.0%</div>
+              </div>
+            </div>
+            <div class="subcategory-card">
+              <div class="subcategory-rank">5</div>
+              <div class="subcategory-info">
+                <h4>🛋️ Furnishings</h4>
+                <div class="subcategory-value">$217,000</div>
+                <div class="subcategory-percent">9.3%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4: Business Objectives -->
+    <div class="slide" data-slide="4">
+      <div class="slide-content">
+        <h2 class="slide-title">Business Objectives</h2>
+        <div class="objectives-grid">
+          <div class="objective-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="objective-icon">📊</div>
+            <h3>Data-Driven Forecasting</h3>
+            <p>Accurate sales predictions</p>
+          </div>
+          <div class="objective-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="objective-icon">📈</div>
+            <h3>Identify Patterns</h3>
+            <p>Discover sales trends</p>
+          </div>
+          <div class="objective-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <div class="objective-icon">📦</div>
+            <h3>Inventory Planning</h3>
+            <p>Optimize stock levels</p>
+          </div>
+          <div class="objective-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+            <div class="objective-icon">⚡</div>
+            <h3>Optimize Resources</h3>
+            <p>Efficient allocation</p>
+          </div>
+          <div class="objective-card" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+            <div class="objective-icon">🌍</div>
+            <h3>Regional Performance</h3>
+            <p>Track by geography</p>
+          </div>
+          <div class="objective-card" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+            <div class="objective-icon">⚙️</div>
+            <h3>Real-Time Predictions</h3>
+            <p>Instant forecasts</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 5: Key Metrics Dashboard -->
+    <div class="slide" data-slide="5">
+      <div class="slide-content">
+        <h2 class="slide-title">Key Metrics Dashboard</h2>
+        <div class="dashboard-grid">
+          <div class="dashboard-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="dashboard-icon">💰</div>
+            <div class="dashboard-value">$2,260,536</div>
+            <div class="dashboard-label">Total Sales</div>
+            <div class="dashboard-trend">4 Years Data</div>
+          </div>
+          <div class="dashboard-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="dashboard-icon">👥</div>
+            <div class="dashboard-value">$1,150,000</div>
+            <div class="dashboard-label">Consumer Segment</div>
+            <div class="dashboard-subtitle">Top Segment (51%)</div>
+          </div>
+          <div class="dashboard-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <div class="dashboard-icon">🗺️</div>
+            <div class="dashboard-value">$710,000</div>
+            <div class="dashboard-label">West Region</div>
+            <div class="dashboard-subtitle">Top Region (31%)</div>
+          </div>
+          <div class="dashboard-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+            <div class="dashboard-icon">💻</div>
+            <div class="dashboard-value">$830,000</div>
+            <div class="dashboard-label">Technology</div>
+            <div class="dashboard-subtitle">Top Category (36%)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 6: Segment Breakdown -->
+    <div class="slide" data-slide="6">
+      <div class="slide-content">
+        <h2 class="slide-title">Customer Segment Analysis</h2>
+        <div class="segment-layout">
+          <div class="donut-chart-container">
+            <svg class="donut-chart" viewBox="0 0 200 200">
+              <circle cx="100" cy="100" r="80" fill="none" stroke="#6366F1" stroke-width="40" stroke-dasharray="257.61 508.94" transform="rotate(-90 100 100)"/>
+              <circle cx="100" cy="100" r="80" fill="none" stroke="#10B981" stroke-width="40" stroke-dasharray="152.05 508.94" stroke-dashoffset="-257.61" transform="rotate(-90 100 100)"/>
+              <circle cx="100" cy="100" r="80" fill="none" stroke="#F59E0B" stroke-width="40" stroke-dasharray="96.35 508.94" stroke-dashoffset="-409.66" transform="rotate(-90 100 100)"/>
+              <text x="100" y="95" text-anchor="middle" class="donut-center-text" font-size="24" font-weight="bold" fill="#1a202c">100%</text>
+              <text x="100" y="115" text-anchor="middle" class="donut-center-label" font-size="12" fill="#718096">Total Sales</text>
+            </svg>
+            <div class="chart-legend">
+              <div class="legend-item">
+                <span class="legend-color" style="background: #6366F1;"></span>
+                <span class="legend-text">Consumer 51%</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-color" style="background: #10B981;"></span>
+                <span class="legend-text">Corporate 30%</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-color" style="background: #F59E0B;"></span>
+                <span class="legend-text">Home Office 19%</span>
+              </div>
+            </div>
+          </div>
+          <div class="segment-details">
+            <div class="segment-detail-card" style="border-left: 5px solid #6366F1;">
+              <div class="segment-header">
+                <h3>Consumer</h3>
+                <span class="segment-badge" style="background: #6366F1;">51%</span>
+              </div>
+              <div class="segment-value">$1,150,000</div>
+              <p class="segment-desc">Largest segment with consistent growth</p>
+            </div>
+            <div class="segment-detail-card" style="border-left: 5px solid #10B981;">
+              <div class="segment-header">
+                <h3>Corporate</h3>
+                <span class="segment-badge" style="background: #10B981;">30%</span>
+              </div>
+              <div class="segment-value">$690,000</div>
+              <p class="segment-desc">Strong B2B performance</p>
+            </div>
+            <div class="segment-detail-card" style="border-left: 5px solid #F59E0B;">
+              <div class="segment-header">
+                <h3>Home Office</h3>
+                <span class="segment-badge" style="background: #F59E0B;">19%</span>
+              </div>
+              <div class="segment-value">$430,000</div>
+              <p class="segment-desc">Growing small business market</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 7: Geographic Analysis -->
+    <div class="slide" data-slide="7">
+      <div class="slide-content">
+        <h2 class="slide-title">Geographic Performance</h2>
+        <div class="geo-chart-container">
+          <div class="bar-chart">
+            <div class="bar-item">
+              <div class="bar-label">
+                <span class="region-icon">🌅</span>
+                <span class="region-name">West</span>
+              </div>
+              <div class="bar-wrapper">
+                <div class="bar-fill" style="width: 31%; background: linear-gradient(90deg, #EF4444 0%, #F87171 100%);"></div>
+                <span class="bar-value">$710,000</span>
+              </div>
+              <div class="bar-percentage">31%</div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label">
+                <span class="region-icon">🌄</span>
+                <span class="region-name">East</span>
+              </div>
+              <div class="bar-wrapper">
+                <div class="bar-fill" style="width: 29%; background: linear-gradient(90deg, #3B82F6 0%, #60A5FA 100%);"></div>
+                <span class="bar-value">$670,000</span>
+              </div>
+              <div class="bar-percentage">29%</div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label">
+                <span class="region-icon">🏔️</span>
+                <span class="region-name">Central</span>
+              </div>
+              <div class="bar-wrapper">
+                <div class="bar-fill" style="width: 22%; background: linear-gradient(90deg, #8B5CF6 0%, #A78BFA 100%);"></div>
+                <span class="bar-value">$500,000</span>
+              </div>
+              <div class="bar-percentage">22%</div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-label">
+                <span class="region-icon">🌴</span>
+                <span class="region-name">South</span>
+              </div>
+              <div class="bar-wrapper">
+                <div class="bar-fill" style="width: 19%; background: linear-gradient(90deg, #F97316 0%, #FB923C 100%);"></div>
+                <span class="bar-value">$390,000</span>
+              </div>
+              <div class="bar-percentage">19%</div>
+            </div>
+          </div>
+          <div class="geo-insights">
+            <div class="insight-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <div class="insight-icon">🏆</div>
+              <h3>West Leads</h3>
+              <p>Strongest regional performance</p>
+            </div>
+            <div class="insight-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+              <div class="insight-icon">📊</div>
+              <h3>East Close 2nd</h3>
+              <p>Competitive market share</p>
+            </div>
+            <div class="insight-box" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+              <div class="insight-icon">🎯</div>
+              <h3>Growth Opportunity</h3>
+              <p>South region potential</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 8: Product Category Analysis -->
+    <div class="slide" data-slide="8">
+      <div class="slide-content">
+        <h2 class="slide-title">Product Category Performance</h2>
+        <div class="category-layout">
+          <div class="category-bars">
+            <div class="category-bar-item">
+              <div class="category-header">
+                <div class="category-info">
+                  <span class="category-icon">💻</span>
+                  <h3>Technology</h3>
+                </div>
+                <div class="category-stats">
+                  <span class="category-percent">36%</span>
+                  <span class="category-amount">$830,000</span>
+                </div>
+              </div>
+              <div class="category-progress">
+                <div class="category-progress-fill" style="width: 36%; background: linear-gradient(90deg, #0EA5E9 0%, #38BDF8 100%);"></div>
+              </div>
+            </div>
+            <div class="category-bar-item">
+              <div class="category-header">
+                <div class="category-info">
+                  <span class="category-icon">🪑</span>
+                  <h3>Furniture</h3>
+                </div>
+                <div class="category-stats">
+                  <span class="category-percent">32%</span>
+                  <span class="category-amount">$730,000</span>
+                </div>
+              </div>
+              <div class="category-progress">
+                <div class="category-progress-fill" style="width: 32%; background: linear-gradient(90deg, #06B6D4 0%, #22D3EE 100%);"></div>
+              </div>
+            </div>
+            <div class="category-bar-item">
+              <div class="category-header">
+                <div class="category-info">
+                  <span class="category-icon">📎</span>
+                  <h3>Office Supplies</h3>
+                </div>
+                <div class="category-stats">
+                  <span class="category-percent">31%</span>
+                  <span class="category-amount">$710,000</span>
+                </div>
+              </div>
+              <div class="category-progress">
+                <div class="category-progress-fill" style="width: 31%; background: linear-gradient(90deg, #14B8A6 0%, #2DD4BF 100%);"></div>
+              </div>
+            </div>
+          </div>
+          <div class="category-insights">
+            <div class="category-insight-card">
+              <div class="insight-badge" style="background: #0EA5E9;">🎯</div>
+              <h4>Tech Dominates</h4>
+              <p>Highest revenue category with strong customer demand</p>
+            </div>
+            <div class="category-insight-card">
+              <div class="insight-badge" style="background: #06B6D4;">⚖️</div>
+              <h4>Balanced Portfolio</h4>
+              <p>Even distribution across all three categories</p>
+            </div>
+            <div class="category-insight-card">
+              <div class="insight-badge" style="background: #14B8A6;">📈</div>
+              <h4>Steady Growth</h4>
+              <p>Office supplies showing consistent performance</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 9: ML Approach -->
+    <div class="slide" data-slide="9">
+      <div class="slide-content">
+        <h2 class="slide-title">Machine Learning Pipeline</h2>
+        <div class="ml-pipeline-layout">
+          <div class="pipeline-flow">
+            <div class="pipeline-step">
+              <div class="step-number">1</div>
+              <div class="step-icon" style="background: #6366F1;">📥</div>
+              <h3>Data Preprocessing</h3>
+              <p>9,800 daily transactions → 105 weekly records</p>
+            </div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-step">
+              <div class="step-number">2</div>
+              <div class="step-icon" style="background: #10B981;">🔧</div>
+              <h3>Feature Engineering</h3>
+              <p>13 features engineered (temporal + lag)</p>
+            </div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-step">
+              <div class="step-number">3</div>
+              <div class="step-icon" style="background: #F59E0B;">🤖</div>
+              <h3>Model Selection</h3>
+              <p>Test 7 algorithms</p>
+            </div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-step">
+              <div class="step-number">4</div>
+              <div class="step-icon" style="background: #EF4444;">⚙️</div>
+              <h3>Hyperparameter Tuning</h3>
+              <p>Optimize parameters</p>
+            </div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-step">
+              <div class="step-number">5</div>
+              <div class="step-icon" style="background: #8B5CF6;">✅</div>
+              <h3>Validation</h3>
+              <p>80/20 split: 84 train, 21 test weeks</p>
+            </div>
+          </div>
+          <div class="features-used">
+            <h3 class="features-title">Key Features Used</h3>
+            <div class="data-aggregation-stats">
+              <div class="agg-stat">
+                <span class="agg-label">Original Data:</span>
+                <span class="agg-value">9,800 transactions</span>
+              </div>
+            </div>
+            <div class="feature-categories">
+              <div class="feature-category">
+                <h4 class="feature-category-title">⏱️ Temporal Features</h4>
+                <div class="feature-tags">
+                  <div class="feature-tag" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">📅 Order Year</div>
+                  <div class="feature-tag" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">📆 Order Week</div>
+                  <div class="feature-tag" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🗓️ Order Month</div>
+                  <div class="feature-tag" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">📊 Day of Week</div>
+                </div>
+              </div>
+              <div class="feature-category">
+                <h4 class="feature-category-title">🔧 Engineered Features</h4>
+                <div class="feature-tags">
+                  <div class="feature-tag" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">🔄 Sine/Cosine Transforms</div>
+                  <div class="feature-tag" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">⏮️ Lag Features (1,4,13,52)</div>
+                  <div class="feature-tag" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">📈 4-Week Rolling Mean</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 10: Model Comparison -->
+    <div class="slide" data-slide="10">
+      <div class="slide-content">
+        <h2 class="slide-title">Model Performance Comparison</h2>
+        <div class="model-comparison">
+          <div class="comparison-chart">
+            <div class="model-bar winner">
+              <div class="model-name">ElasticNet 🏆</div>
+              <div class="model-metrics-mini">MAE: $156.99 | RMSE: $643.20 | Adjusted R²: 96.23% | MAPE: 0.53%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 96.23%; background: linear-gradient(90deg, #10B981 0%, #34D399 100%);"></div>
+                <span class="model-score">Adjusted R² 96.23%</span>
+              </div>
+            </div>
+            <div class="model-bar">
+              <div class="model-name">Ridge Regression</div>
+              <div class="model-metrics-mini">MAE: $152.22 | RMSE: $645.06 | Adjusted R²: 96.20% | MAPE: 0.51%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 96.20%; background: #94A3B8;"></div>
+                <span class="model-score">Adjusted R² 96.20%</span>
+              </div>
+            </div>
+            <div class="model-bar">
+              <div class="model-name">XGBoost</div>
+              <div class="model-metrics-mini">MAE: $585.81 | RMSE: $793.87 | Adjusted R²: 94.25% | MAPE: 2.73%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 94.25%; background: #94A3B8;"></div>
+                <span class="model-score">Adjusted R² 94.25%</span>
+              </div>
+            </div>
+            <div class="model-bar">
+              <div class="model-name">Gradient Boosting</div>
+              <div class="model-metrics-mini">MAE: $628.31 | RMSE: $852.59 | Adjusted R²: 93.37% | MAPE: 2.79%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 93.37%; background: #94A3B8;"></div>
+                <span class="model-score">Adjusted R² 93.37%</span>
+              </div>
+            </div>
+            <div class="model-bar">
+              <div class="model-name">Lasso Regression</div>
+              <div class="model-metrics-mini">MAE: $303.17 | RMSE: $1,290.78 | Adjusted R²: 84.80% | MAPE: 1.01%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 84.80%; background: #94A3B8;"></div>
+                <span class="model-score">Adjusted R² 84.80%</span>
+              </div>
+            </div>
+            <div class="model-bar">
+              <div class="model-name">AdaBoost</div>
+              <div class="model-metrics-mini">MAE: $882.67 | RMSE: $1,344.89 | Adjusted R²: 83.50% | MAPE: 3.70%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 83.50%; background: #94A3B8;"></div>
+                <span class="model-score">Adjusted R² 83.50%</span>
+              </div>
+            </div>
+            <div class="model-bar">
+              <div class="model-name">CatBoost</div>
+              <div class="model-metrics-mini">MAE: $939.15 | RMSE: $1,457.97 | Adjusted R²: 80.61% | MAPE: 4.35%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 80.61%; background: #94A3B8;"></div>
+                <span class="model-score">Adjusted R² 80.61%</span>
+              </div>
+            </div>
+            <div class="model-bar">
+              <div class="model-name">Random Forest</div>
+              <div class="model-metrics-mini">MAE: $1,660.09 | RMSE: $2,492.25 | Adjusted R²: 43.35% | MAPE: 8.01%</div>
+              <div class="model-bar-wrapper">
+                <div class="model-bar-fill" style="width: 43.35%; background: #94A3B8;"></div>
+                <span class="model-score">Adjusted R² 43.35%</span>
+              </div>
+            </div>
+          </div>
+          <div class="winner-details">
+            <div class="winner-badge">
+              <div class="badge-icon">🏆</div>
+              <h3>Winner: ElasticNet</h3>
+              <p>Best performing model</p>
+            </div>
+            <div class="winner-metrics">
+              <div class="metric-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="metric-label">Adjusted R² Score</div>
+                <div class="metric-big-value">96.23%</div>
+              </div>
+              <div class="metric-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="metric-label">MAE</div>
+                <div class="metric-big-value">$156.99</div>
+              </div>
+              <div class="metric-box" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="metric-label">RMSE</div>
+                <div class="metric-big-value">$643.20</div>
+              </div>
+              <div class="metric-box" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                <div class="metric-label">MAPE</div>
+                <div class="metric-big-value">0.53%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 11: Model Performance Metrics -->
+    <div class="slide" data-slide="11">
+      <div class="slide-content">
+        <h2 class="slide-title">ElasticNet Model Performance</h2>
+        <div class="performance-grid">
+          <div class="gauge-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="gauge-container">
+              <svg class="gauge" viewBox="0 0 200 120">
+                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="20" stroke-linecap="round"/>
+                <path d="M 20 100 A 80 80 0 0 1 175 105" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+                <text x="100" y="90" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">$157</text>
+                <text x="100" y="110" text-anchor="middle" font-size="14" fill="rgba(255,255,255,0.9)">Mean Absolute Error</text>
+              </svg>
+            </div>
+            <div class="gauge-footer">
+              <span class="check-icon">✓</span>
+              <span>Excellent</span>
+            </div>
+          </div>
+          <div class="gauge-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="gauge-container">
+              <svg class="gauge" viewBox="0 0 200 120">
+                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="20" stroke-linecap="round"/>
+                <path d="M 20 100 A 80 80 0 0 1 172 108" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+                <text x="100" y="90" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">$643</text>
+                <text x="100" y="110" text-anchor="middle" font-size="14" fill="rgba(255,255,255,0.9)">Root Mean Squared Error</text>
+              </svg>
+            </div>
+            <div class="gauge-footer">
+              <span class="check-icon">✓</span>
+              <span>Strong</span>
+            </div>
+          </div>
+          <div class="gauge-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <div class="gauge-container">
+              <svg class="gauge" viewBox="0 0 200 120">
+                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="20" stroke-linecap="round"/>
+                <path d="M 20 100 A 80 80 0 0 1 177 103" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+                <text x="100" y="90" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">96.23%</text>
+                <text x="100" y="110" text-anchor="middle" font-size="14" fill="rgba(255,255,255,0.9)">Adjusted R² Score</text>
+              </svg>
+            </div>
+            <div class="gauge-footer">
+              <span class="check-icon">✓</span>
+              <span>Outstanding</span>
+            </div>
+          </div>
+          <div class="gauge-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+            <div class="gauge-container">
+              <svg class="gauge" viewBox="0 0 200 120">
+                <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="20" stroke-linecap="round"/>
+                <path d="M 20 100 A 80 80 0 0 1 21 100.5" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+                <text x="100" y="90" text-anchor="middle" font-size="32" font-weight="bold" fill="#fff">0.53%</text>
+                <text x="100" y="110" text-anchor="middle" font-size="14" fill="rgba(255,255,255,0.9)">MAPE</text>
+              </svg>
+            </div>
+            <div class="gauge-footer">
+              <span class="check-icon">✓</span>
+              <span>Excellent</span>
+            </div>
+          </div>
+        </div>
+        <div class="performance-summary">
+          <div class="weekly-sales-stats">
+            <h3 class="stats-title">📊 Weekly Sales Statistics</h3>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <div class="stat-label">Average Weekly Sales</div>
+                <div class="stat-value">$21,529</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-label">Min Weekly Sales</div>
+                <div class="stat-value">$2,174.51</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-label">Max Weekly Sales</div>
+                <div class="stat-value">$35,998.90</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-label">Weekly Sales Range</div>
+                <div class="stat-value">$33,824.39</div>
+              </div>
+            </div>
+          </div>
+          <div class="summary-card">
+            <h3>🎯 Model Highlights</h3>
+            <ul>
+              <li>Highest Adjusted R² score (96.23%) among all 8 models tested</li>
+              <li>Lowest mean absolute error: $156.99 (±$157 prediction error)</li>
+              <li>RMSE: $643.20 (penalizes larger errors effectively)</li>
+              <li>Explains 96.23% of variance in weekly sales data</li>
+              <li>MAPE: 0.53% (lowest relative error among all models)</li>
+              <li>Optimal balance between L1 and L2 regularization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 12: Conclusion -->
+    <div class="slide" data-slide="12">
+      <div class="slide-content">
+        <h2 class="slide-title">Conclusion &amp; Next Steps</h2>
+        <div class="conclusion-layout">
+          <div class="achievements">
+            <h3 class="section-heading">✅ Achievements</h3>
+            <div class="achievement-card">
+              <div class="achievement-icon" style="background: #10B981;">🏆</div>
+              <div class="achievement-content">
+                <h4>Low MAPE Among All Models</h4>
+                <p>ElasticNet achieved lowest error metrics</p>
+              </div>
+            </div>
+            <div class="achievement-card">
+              <div class="achievement-icon" style="background: #6366F1;">📊</div>
+              <div class="achievement-content">
+                <h4>Forecasting Weekly Sales Data</h4>
+                <p>Successfully predicting weekly sales using ML</p>
+              </div>
+            </div>
+            <div class="achievement-card">
+              <div class="achievement-icon" style="background: #F59E0B;">📈</div>
+              <div class="achievement-content">
+                <h4>Time Series Analysis</h4>
+                <p>Comprehensive temporal pattern analysis</p>
+              </div>
+            </div>
+          </div>
+          <div class="next-steps">
+            <h3 class="section-heading">🎯 Next Steps</h3>
+            <div class="step-card">
+              <div class="step-number" style="background: #EF4444;">1</div>
+              <div class="step-content">
+                <h4>Adding Exogenous Features</h4>
+                <p>Incorporate holidays, promotions, weather</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-number" style="background: #8B5CF6;">2</div>
+              <div class="step-content">
+                <h4>Applying Transformers</h4>
+                <p>Use transformer models for advanced predictions</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-number" style="background: #06B6D4;">3</div>
+              <div class="step-content">
+                <h4>Expanding Forecast Horizons</h4>
+                <p>Fortnight, monthly, quarterly predictions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <div class="contact-details">
+              <h4>Contact</h4>
+              <p>Sachin Thakur</p>
+            </div>
+          </div>
+          <div class="thank-you">
+            <h2>Thank You! 🙏</h2>
+            <p>Questions &amp; Discussion</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Controls -->
+  <div class="navigation">
+    <button class="nav-btn prev-btn" id="prevBtn">
+      <span>←</span>
+    </button>
+    <div class="slide-counter" id="slideCounter">1 / 12</div>
+    <button class="nav-btn next-btn" id="nextBtn">
+      <span>→</span>
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
